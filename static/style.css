@@ -1,0 +1,17 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    transition: background 0.3s ease;
+}
+
+.buttons button {
+    font-size: 40px;
+    margin: 10px;
+    padding: 10px;
+}
+
+.happy { background-color: #ffe066; }
+.neutral { background-color: #cccccc; }
+.sad { background-color: #89c2ff; }
+.angry { background-color: #ff6b6b; }
+.tired { background-color: #b197fc; }

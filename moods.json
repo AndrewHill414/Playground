@@ -1,0 +1,18 @@
+[
+  {
+    "mood": "happy",
+    "timestamp": "2026-03-03 11:09:53"
+  },
+  {
+    "mood": "angry",
+    "timestamp": "2026-03-03 11:09:56"
+  },
+  {
+    "mood": "angry",
+    "timestamp": "2026-03-03 11:10:00"
+  },
+  {
+    "mood": "tired",
+    "timestamp": "2026-03-03 11:10:02"
+  }
+]

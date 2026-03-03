@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mood Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h1>How Are You Feeling?</h1>
+
+    <div class="buttons">
+        <button onclick="setMood('happy')">😄</button>
+        <button onclick="setMood('neutral')">😐</button>
+        <button onclick="setMood('sad')">😢</button>
+        <button onclick="setMood('angry')">😡</button>
+        <button onclick="setMood('tired')">😴</button>
+    </div>
+
+    <button onclick="loadStats()">View Mood History</button>
+
+    <div id="stats"></div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
